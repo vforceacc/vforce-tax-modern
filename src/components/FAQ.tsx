@@ -8,6 +8,8 @@ export default function FAQ() {
   const faqs = [
     { q: "What documents do I need for my tax return?", a: "Generally, you'll need your PAYG summaries, bank interest statements, private health insurance details, and receipts for work-related expenses. For businesses, we'll need access to your cloud accounting software or a summary of income and expenses." },
     { q: "How long does a tax refund take?", a: "Once we lodge your return electronically with the ATO, most refunds are processed within 10 to 14 business days. We ensure all information is accurate to prevent any unnecessary delays." },
+    { q: "Why should I choose a CPA over a regular tax agent in Townsville?", a: "A Certified Practising Accountant (CPA) holds advanced qualifications and adheres to strict professional standards. Choosing a CPA ensures you receive strategic business advisory, complex tax planning, and compliance advice that goes far beyond standard returns." },
+    { q: "How does V-Force Tax handle cloud accounting for small businesses?", a: "We are experts in Xero, MYOB, and QuickBooks. We help North Queensland businesses migrate to the cloud, providing real-time financial reporting, BAS automation, and streamlined bookkeeping." },
     { q: "Do I need to be in Townsville to work with you?", a: "While we love seeing our clients in our Townsville office, we are fully digital. We support businesses and individuals across Australia using secure cloud portals and video conferencing." }
   ];
 

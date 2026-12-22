@@ -69,24 +69,67 @@ const Features = () => (
 );
 
 const SEOBlock = () => (
-  <section className="py-32 bg-vforce-secondary border-y border-vforce-border">
+  <section id="about" className="py-32 bg-vforce-secondary border-y border-vforce-border">
     <div className="max-w-7xl mx-auto px-6 lg:px-12">
-      <div className="max-w-3xl">
-        <h2 className="text-4xl font-black text-vforce-navy italic tracking-tighter mb-8 uppercase">Townsville Business Tax Solutions, Simplified</h2>
-        <div className="space-y-6 text-vforce-charcoal leading-relaxed font-medium">
-          <p>
-            At VForce Tax, we support individuals and businesses across Townsville with expert tax planning, accounting, and financial advice. Our team of experienced <strong className="text-vforce-navy">CPAs, ASIC agents, and Tax Practitioners Board–registered professionals</strong> deliver personalised solutions tailored to your unique needs.
-          </p>
-          <p>
-            Generic accountants don't understand the specific logistical hurdles or the local community dynamics that drive Townsville's success. Whether you are in Mount Louisa, Kirwan, or the CBD, we are your <strong className="text-vforce-navy">trusted Townsville tax specialists</strong>.
-          </p>
-          <ul className="grid md:grid-cols-2 gap-4 mt-8">
-            {["CPA Certified", "ASIC Registered", "TPB Registered Agent", "Tax Planning Experts", "BAS/GST Specialists", "Xero Certified Advisor"].map(item => (
-              <li key={item} className="flex items-center text-sm font-bold text-vforce-navy uppercase tracking-wider">
-                <CheckCircle2 className="w-5 h-5 text-vforce-emerald mr-3 drop-shadow-[0_0_8px_rgba(5,150,105,0.3)]" /> {item}
-              </li>
+      <div className="grid lg:grid-cols-12 gap-14 items-start">
+        <div className="lg:col-span-7">
+          <div className="inline-flex items-center text-vforce-emerald font-black tracking-[0.4em] uppercase text-[10px] mb-6">
+            <span className="w-8 h-[1px] bg-vforce-emerald mr-4"></span> About V-Force Tax
+          </div>
+          <h2 className="text-4xl lg:text-5xl font-black text-vforce-navy italic tracking-tighter mb-8 uppercase font-heading">
+            Townsville Business Tax Solutions, <span className="text-vforce-emerald">Simplified.</span>
+          </h2>
+          <div className="space-y-6 text-vforce-charcoal leading-relaxed font-medium">
+            <p>
+              At V-Force Tax, we support individuals and businesses across Townsville and North Queensland with expert tax planning, accounting, and financial advice. Our team of experienced <strong className="text-vforce-navy">CPAs, ASIC registered agents, and Tax Practitioners Board registered professionals</strong> deliver personalised solutions tailored to your unique needs.
+            </p>
+            <p>
+              Generic accountants do not understand the specific logistical hurdles or the local community dynamics that drive North Queensland&apos;s economy. From mining and agriculture to healthcare and trades, whether you are in Mount Louisa, Kirwan, or the CBD, we combine deep local advisory expertise with modern cloud platforms like Xero to engineer lasting financial outcomes.
+            </p>
+            <ul className="grid sm:grid-cols-2 gap-4 pt-4">
+              {["CPA Certified", "ASIC Registered", "TPB Registered Agent", "Tax Planning Experts", "BAS/GST Specialists", "Xero Certified Advisor"].map(item => (
+                <li key={item} className="flex items-center text-sm font-bold text-vforce-navy uppercase tracking-wider">
+                  <CheckCircle2 className="w-5 h-5 text-vforce-emerald mr-3 shrink-0 drop-shadow-[0_0_8px_rgba(5,150,105,0.3)]" /> {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        {/* Consolidated from About Us: The V-Force Difference & Core Values */}
+        <div className="lg:col-span-5 space-y-6">
+          <div className="bg-white border border-vforce-border rounded-[2.5rem] p-8 md:p-10 shadow-sm">
+            <h3 className="text-2xl font-black text-vforce-navy uppercase italic tracking-tighter mb-6 font-heading">
+              The V-Force Difference
+            </h3>
+            <ul className="space-y-4">
+              {[
+                "Proactive tax planning instead of reactive filing",
+                "Deep understanding of NQ industries (Mining, Ag, Health, Trades)",
+                "Transparent, fixed-fee pricing structures",
+                "Modern cloud technology stack (Xero, MYOB, QuickBooks)",
+                "Jargon-free communication"
+              ].map((item, idx) => (
+                <li key={idx} className="flex items-start text-vforce-charcoal font-bold text-sm tracking-wide">
+                  <span className="w-2 h-2 mt-1.5 rounded-full bg-vforce-emerald mr-4 shrink-0 shadow-[0_0_8px_rgba(5,150,105,0.4)]"></span>
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <div className="grid grid-cols-3 gap-3">
+            {[
+              { title: "Integrity", desc: "Ethical, compliant advice" },
+              { title: "Precision", desc: "Tailored tax engineering" },
+              { title: "Velocity", desc: "Real-time cloud numbers" }
+            ].map((val) => (
+              <div key={val.title} className="bg-white border border-vforce-border rounded-2xl p-4 text-center">
+                <div className="text-sm font-black text-vforce-navy uppercase italic font-heading text-vforce-emerald">{val.title}</div>
+                <p className="text-[11px] text-vforce-charcoal font-semibold mt-1 leading-snug">{val.desc}</p>
+              </div>
             ))}
-          </ul>
+          </div>
         </div>
       </div>
     </div>

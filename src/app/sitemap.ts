@@ -29,6 +29,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   // News routes
   const newsRoutes = [
+    '/news/rba-holds-rates-december-2026',
+    '/news/productivity-impact-cgt-changes',
     '/news/2026-27-tax-reform',
     '/news/federal-budget-2026-property-investors',
     '/news/instant-asset-write-off-20000',

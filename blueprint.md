@@ -96,6 +96,7 @@ npx -y firebase-tools@latest apphosting:secrets:set GMAIL_APP_PASSWORD
 *   [x] 20. Harden enquiry form & `/api/enquire` against spam (Cloudflare Turnstile, honeypot, timing check, payload/spam validation, two-tier rate limiting, locked-down Firestore rules, 1-hour `expireAt` TTL).
 *   [x] 21. Replace mobile "Best Mobile Experience" prompt on `/booking` with a native automatic redirect to Microsoft Bookings (server-side UA/Client Hints redirect + client-side narrow viewport fallback using `window.location.replace`).
 *   [x] 22. Port hover mega-menu drawer navigation (`Navbar.tsx`) and native Australian Tax Calculator (`/tax-calculator`, `src/lib/tax-calculator.ts`, `src/components/TaxCalculator.tsx`) with V-Force Tax branding and FY 2025–26 / 2026–27 ATO resident rates.
+*   [x] 23. Publish RBA December 2026 4.85% cash rate news article (`/news/rba-holds-rates-december-2026`, zero em-dashes, all inline `.au` source links preserved), fix `/tax-ai-guide` light-theme contrast/styling, and consolidate About Us content into the homepage while removing the About Us top nav item.
 
 ## Plan for Favicon Update [COMPLETED]
 

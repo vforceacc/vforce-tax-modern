@@ -7,6 +7,14 @@ export const metadata = {
 
 const newsArticles = [
   {
+    slug: 'rba-holds-rates-december-2026',
+    title: 'RBA Holds Rates at 4.85% in December 2026: What It Means for 2027',
+    excerpt: 'The RBA left the cash rate unchanged at 4.85% in December 2026. Explore the 2027 rate forecast, key RBA meeting dates, and what higher borrowing costs mean for your tax return.',
+    date: 'December 22, 2026',
+    category: 'Economic & Tax Updates',
+    readTime: '5 min read',
+  },
+  {
     slug: 'productivity-impact-cgt-changes',
     title: 'Treasurer Challenged on Productivity Impact of CGT Changes',
     excerpt: 'Business groups challenge the Treasurer on how proposed Capital Gains Tax (CGT) changes will boost productivity. Learn how to maximise your position.',

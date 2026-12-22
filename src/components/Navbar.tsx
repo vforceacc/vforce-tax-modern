@@ -257,18 +257,6 @@ const Navbar = () => {
               })}
 
               <Link
-                href="/about"
-                onMouseEnter={closeDrawer}
-                className={`text-[11px] font-black uppercase tracking-[0.18em] py-3 font-heading border-b-2 transition-all duration-200 ${
-                  pathname === '/about'
-                    ? 'text-vforce-emerald border-vforce-emerald'
-                    : 'text-vforce-charcoal border-transparent hover:text-vforce-navy'
-                }`}
-              >
-                About Us
-              </Link>
-
-              <Link
                 href="/contact"
                 onMouseEnter={closeDrawer}
                 className={`text-[11px] font-black uppercase tracking-[0.18em] py-3 font-heading border-b-2 transition-all duration-200 ${
@@ -465,13 +453,6 @@ const Navbar = () => {
             ))}
 
             <div className="mt-2 pt-2 border-t border-vforce-border">
-              <Link
-                href="/about"
-                className="block w-full text-left text-vforce-navy text-2xl font-black py-3 px-4 min-h-[44px] hover:text-vforce-emerald transition-colors italic font-heading"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                ABOUT US
-              </Link>
               <Link
                 href="/contact"
                 className="block w-full text-left text-vforce-navy text-2xl font-black py-3 px-4 min-h-[44px] hover:text-vforce-emerald transition-colors italic font-heading"
