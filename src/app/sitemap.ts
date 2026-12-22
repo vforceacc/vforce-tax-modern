@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/terms',
     '/booking',
     '/news',
+    '/tax-calculator',
     '/tax-ai-guide',
     '/individual-tax',
     '/business-tax',

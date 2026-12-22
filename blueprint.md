@@ -95,6 +95,7 @@ npx -y firebase-tools@latest apphosting:secrets:set GMAIL_APP_PASSWORD
 *   [x] 19. Publish new article regarding the Treasurer and CGT productivity impacts.
 *   [x] 20. Harden enquiry form & `/api/enquire` against spam (Cloudflare Turnstile, honeypot, timing check, payload/spam validation, two-tier rate limiting, locked-down Firestore rules, 1-hour `expireAt` TTL).
 *   [x] 21. Replace mobile "Best Mobile Experience" prompt on `/booking` with a native automatic redirect to Microsoft Bookings (server-side UA/Client Hints redirect + client-side narrow viewport fallback using `window.location.replace`).
+*   [x] 22. Port hover mega-menu drawer navigation (`Navbar.tsx`) and native Australian Tax Calculator (`/tax-calculator`, `src/lib/tax-calculator.ts`, `src/components/TaxCalculator.tsx`) with V-Force Tax branding and FY 2025–26 / 2026–27 ATO resident rates.
 
 ## Plan for Favicon Update [COMPLETED]
 

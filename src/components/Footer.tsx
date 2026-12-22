@@ -53,9 +53,10 @@ const Footer = () => {
             </div>
           ))}
         </div>
-        <div className="border-t border-vforce-border pt-12 flex flex-col md:row justify-between items-center gap-6">
+        <div className="border-t border-vforce-border pt-12 flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-[10px] font-bold text-vforce-charcoal tracking-[0.2em] uppercase">© {new Date().getFullYear()} VFORCE TAX. ALL RIGHTS RESERVED.</div>
-          <div className="flex space-x-8">
+          <div className="flex flex-wrap justify-center gap-x-8 gap-y-3">
+            <Link href="/tax-calculator" className="text-[10px] font-bold text-vforce-charcoal hover:text-vforce-navy uppercase tracking-widest transition-colors">Tax Calculator</Link>
             <Link href="/about" className="text-[10px] font-bold text-vforce-charcoal hover:text-vforce-navy uppercase tracking-widest transition-colors">About</Link>
             <Link href="/news" className="text-[10px] font-bold text-vforce-charcoal hover:text-vforce-navy uppercase tracking-widest transition-colors">News</Link>
             <Link href="/contact" className="text-[10px] font-bold text-vforce-charcoal hover:text-vforce-navy uppercase tracking-widest transition-colors">Contact</Link>
